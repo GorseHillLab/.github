@@ -6,7 +6,7 @@
 
 Small, local-first tools for foresters, note-keepers and tinkerers.
 
-**Website:** [gorsehilllab.com](https://gorsehilllab.com)
+**Website:** [gorsehilllab.com](https://gorsehilllab.com) · **LinkedIn:** [Gorse Hill Lab](https://www.linkedin.com/company/gorsehilllab)
 
 ## Projects
 
