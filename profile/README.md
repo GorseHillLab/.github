@@ -10,6 +10,9 @@ Small, local-first tools for foresters, note-keepers and tinkerers.
 
 ## Projects
 
+<a href="https://gorsehilllab.com/farthest-round/"><img src="https://github.com/GorseHillLab/farthest-round/raw/main/docs/media/title.gif" width="420" alt="Farthest Round: gold pixel letters over an aurora and a ship under full sail"></a>
+
+- **[Farthest Round](https://github.com/GorseHillLab/farthest-round)**: launch a startup the way they chased the Farthest South. A free pixel-art browser game with chiptune sea shanties, open source and public now as a test version. **[Play it in your browser](https://gorsehilllab.com/farthest-round/)**.
 - **[Midstory](https://github.com/GorseHillLab/midstory)**: a local-first chief of staff for people who keep their notes in Markdown. Early preview.
 
 ## Get in touch
